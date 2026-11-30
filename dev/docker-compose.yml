@@ -43,6 +43,10 @@ services:
       - REDIS_CACHE=redis
       - APP_MODE=development
       - BUILD_ASSETS=1
+
+      # ConectaEnte: live fala com o CultBR (default do plugin é dev/simulado)
+      - CONECTAENTE_MODE=live
+      - CONECTAENTE_HOST=https://ente.conecta.cultbr.cultura.gov.br
       - SESSIONS_SAVE_PATH=tcp://redis:6379
       - MAILER_TRANSPORT=smtp://mailhog:1025
       - MAILER_FROM=sysadmin@localhost
